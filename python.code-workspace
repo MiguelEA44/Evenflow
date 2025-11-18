@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../OneDrive/Documentos/python"
+		},
+		{
+			"path": "../../OneDrive/Documentos/tk_proyect"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "tk_proyect"
+	}
+}
